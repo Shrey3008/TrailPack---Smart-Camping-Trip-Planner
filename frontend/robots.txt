@@ -22,4 +22,4 @@ Disallow: /organizer
 Disallow: /admin
 Disallow: /accept-invite
 
-Sitemap: https://trailpack-smart-camping.vercel.app/sitemap.xml
+Sitemap: https://trailpack---smart-camping-trip-planner.shrey30patel.workers.dev/sitemap.xml

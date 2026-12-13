@@ -1,4 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/:path*", "destination": "https://trailpack---smart-camping-trip-planner.shrey30patel.workers.dev/:path*", "permanent": false }
+  ]
 }
